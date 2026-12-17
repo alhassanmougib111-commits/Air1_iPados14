@@ -8,13 +8,13 @@ Made by Hassan Mougib and Meta AI
 
 ## What is this?
 
-iPad Air 1 (A7 chip) was stuck on iOS 12.5.7 forever.
+iPad Air 1 (A7 chip) was stuck on iOS 12.5.8 forever.
 
 This project tries to bring iPadOS 14 to iPad Air 1.
 
 Device Name: Air_1_ios.14
 Target: iPadOS 14
-Original: iOS 12.5.7
+Original: iOS 12.5.8
 
 ## Device
 
