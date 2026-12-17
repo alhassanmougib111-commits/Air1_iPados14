@@ -18,10 +18,10 @@ Original: iOS 12.5.8
 
 ## Device
 
-- Model: iPad Air 1
-- Models: A1474
-- Chip: Apple A7
-- RAM: 1GB
+- Model : iPad Air 1
+- Model number : A1474
+- Chip : Apple A7
+- RAM  : 1GB
 
 ## Tools
 
