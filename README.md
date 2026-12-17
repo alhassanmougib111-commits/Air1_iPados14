@@ -1,4 +1,4 @@
-# Air1_iOS.14 🔥
+# Air1_iPados.14 🔥
 
 Experimental iPadOS 14 Port for iPad Air 1
 
