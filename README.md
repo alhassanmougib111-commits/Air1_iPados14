@@ -36,7 +36,7 @@ Original: iOS 12.5.8
 ## Creator
 
 Hassan Mougib - 13 years old developer
-Creator of H111-Browser, Android 16 on Galaxy S2, Pixel OS 17 on Note 8
+Creator of H111-Browser
 
 ## Warning
 
