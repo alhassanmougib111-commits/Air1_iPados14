@@ -26,6 +26,7 @@ Original: iOS 12.5.8
 ## Tools
 
 - Legacy iOS Kit
+- Meta Ai
 - iPad Air 1
 
 ## Status
@@ -36,6 +37,7 @@ Original: iOS 12.5.8
 ## Creator
 
 Hassan Mougib - 13 years old developer
+
 Creator of H111-Browser
 
 ## Warning
